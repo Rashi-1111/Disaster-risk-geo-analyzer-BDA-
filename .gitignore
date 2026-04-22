@@ -1,0 +1,37 @@
+# Local big tool downloads/extracts
+kafka_*/
+spark_*/
+*.tgz
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache/build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local config / secrets
+.env
+.env.*
+
+# Generated runtime data
+logs/
+checkpoints/
+output/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local Codex metadata
+.codex
+.codex/
